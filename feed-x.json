@@ -1,12 +1,340 @@
 {
-  "generatedAt": "2026-11-30T18:48:57.585Z",
+  "generatedAt": "2026-12-01T06:40:55.876Z",
   "lookbackHours": 24,
-  "x": [],
+  "x": [
+    {
+      "source": "x",
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "tweets": [
+        {
+          "id": "2127626224759714115",
+          "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
+          "createdAt": "2026-12-01T04:49:56.000Z",
+          "url": "https://x.com/swyx/status/2127626224759714115",
+          "likes": 60,
+          "retweets": 0,
+          "replies": 39,
+          "isQuote": true,
+          "quotedTweetId": "1598038815599661056"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "2127647342405054646",
+          "text": "Global reset tomorrow around 4pm PST. We're so back",
+          "createdAt": "2026-12-01T06:13:50.000Z",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646",
+          "likes": 2622,
+          "retweets": 181,
+          "replies": 815,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127632122823549130",
+          "text": "Should we rebrand Codex to Cursor",
+          "createdAt": "2026-12-01T05:13:22.000Z",
+          "url": "https://x.com/thsottiaux/status/2127632122823549130",
+          "likes": 4939,
+          "retweets": 96,
+          "replies": 1293,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127630384460668973",
+          "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc",
+          "createdAt": "2026-12-01T05:06:27.000Z",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973",
+          "likes": 1763,
+          "retweets": 86,
+          "replies": 473,
+          "isQuote": true,
+          "quotedTweetId": "2127535412822659537"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2127608222068695370",
+          "text": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
+          "createdAt": "2026-12-01T03:38:23.000Z",
+          "url": "https://x.com/petergyang/status/2127608222068695370",
+          "likes": 4,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127543291755610555",
+          "text": "And just to not vague post here's one example:\n\nHumans fundamentally are lazy and don't want to read too much. They want the tl:dr version unless it's something they're reading to get some emotion out of the content.\n\nAgents are the opposite - they'll happily read 100+ pages and parse everything and (as far as I know) they don't give a crap about emotions or feelings.",
+          "createdAt": "2026-11-30T23:20:23.000Z",
+          "url": "https://x.com/petergyang/status/2127543291755610555",
+          "likes": 7,
+          "retweets": 0,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127542229313196080",
+          "text": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\"\n\nI think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people.\n\nMaking your content good for agents is fundamentally different from making it good for humans. \n\nAgents already read most code and websites - it's not going to be different for newsletters.\n\nAs a writer, you have to think about both types of customers.",
+          "createdAt": "2026-11-30T23:16:09.000Z",
+          "url": "https://x.com/petergyang/status/2127542229313196080",
+          "likes": 29,
+          "retweets": 0,
+          "replies": 22,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "tweets": [
+        {
+          "id": "2127539948891050155",
+          "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
+          "createdAt": "2026-11-30T23:07:06.000Z",
+          "url": "https://x.com/levie/status/2127539948891050155",
+          "likes": 315,
+          "retweets": 15,
+          "replies": 31,
+          "isQuote": true,
+          "quotedTweetId": "2127538548119339339"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "tweets": [
+        {
+          "id": "2127642910153900324",
+          "text": "GBrain is open source and you can self host\n\nThe fastest to having it work is hosted GBrain at https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ",
+          "createdAt": "2026-12-01T05:56:14.000Z",
+          "url": "https://x.com/garrytan/status/2127642910153900324",
+          "likes": 53,
+          "retweets": 2,
+          "replies": 20,
+          "isQuote": true,
+          "quotedTweetId": "2127633565529919496"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "tweets": [
+        {
+          "id": "2127493223421460805",
+          "text": "The depth of the cyber issue ahead of us is hard to fathom (from Dario).  AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while. https://t.co/j29lBVXO1c",
+          "createdAt": "2026-11-30T20:01:26.000Z",
+          "url": "https://x.com/mattturck/status/2127493223421460805",
+          "likes": 19,
+          "retweets": 7,
+          "replies": 4,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2127562833680544097",
+          "text": "New Zoom background just dropped for work.. (cc @lolawajs &amp; @mhdempsey) https://t.co/NHZUK75Q7c",
+          "createdAt": "2026-12-01T00:38:02.000Z",
+          "url": "https://x.com/nikunj/status/2127562833680544097",
+          "likes": 31,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "tweets": [
+        {
+          "id": "2127619116639162653",
+          "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+          "createdAt": "2026-12-01T04:21:41.000Z",
+          "url": "https://x.com/steipete/status/2127619116639162653",
+          "likes": 70,
+          "retweets": 4,
+          "replies": 10,
+          "isQuote": true,
+          "quotedTweetId": "2127550175057248365"
+        },
+        {
+          "id": "2127601591977164996",
+          "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+          "createdAt": "2026-12-01T03:12:03.000Z",
+          "url": "https://x.com/steipete/status/2127601591977164996",
+          "likes": 2371,
+          "retweets": 53,
+          "replies": 103,
+          "isQuote": true,
+          "quotedTweetId": "2127401341572337778"
+        },
+        {
+          "id": "2127518604203864384",
+          "text": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+          "createdAt": "2026-11-30T21:42:17.000Z",
+          "url": "https://x.com/steipete/status/2127518604203864384",
+          "likes": 5631,
+          "retweets": 108,
+          "replies": 615,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "tweets": [
+        {
+          "id": "2127586565237150117",
+          "text": "disturbing lack of annie dillard on here https://t.co/vd7pp86YpI",
+          "createdAt": "2026-12-01T02:12:20.000Z",
+          "url": "https://x.com/danshipper/status/2127586565237150117",
+          "likes": 21,
+          "retweets": 0,
+          "replies": 4,
+          "isQuote": true,
+          "quotedTweetId": "2127506882172731486"
+        },
+        {
+          "id": "2127563872374796323",
+          "text": "i have a benchmark task where i ask models to turn a full-length book into a 3D world + story\n\nsort of the equivalent of a sparknotes, but as a 3d game\n\nhere's a visual comparison of where Claude vs. GPT models spent time\n\nSO telling: https://t.co/TPxVGNMm7B",
+          "createdAt": "2026-12-01T00:42:10.000Z",
+          "url": "https://x.com/danshipper/status/2127563872374796323",
+          "likes": 81,
+          "retweets": 5,
+          "replies": 34,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127477880775164332",
+          "text": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer\n\n@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:\nhttps://t.co/sVyHieKkkM https://t.co/lczylfgkdG",
+          "createdAt": "2026-11-30T19:00:28.000Z",
+          "url": "https://x.com/danshipper/status/2127477880775164332",
+          "likes": 367,
+          "retweets": 16,
+          "replies": 29,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "tweets": [
+        {
+          "id": "2127482054468386835",
+          "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+          "createdAt": "2026-11-30T19:17:03.000Z",
+          "url": "https://x.com/sama/status/2127482054468386835",
+          "likes": 15523,
+          "retweets": 676,
+          "replies": 793,
+          "isQuote": true,
+          "quotedTweetId": "1598038818472759297"
+        },
+        {
+          "id": "2127481816756216165",
+          "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+          "createdAt": "2026-11-30T19:16:06.000Z",
+          "url": "https://x.com/sama/status/2127481816756216165",
+          "likes": 20103,
+          "retweets": 1607,
+          "replies": 1454,
+          "isQuote": true,
+          "quotedTweetId": "1598038815599661056"
+        },
+        {
+          "id": "2127475421830852976",
+          "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+          "createdAt": "2026-11-30T18:50:41.000Z",
+          "url": "https://x.com/sama/status/2127475421830852976",
+          "likes": 10254,
+          "retweets": 984,
+          "replies": 2830,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "tweets": [
+        {
+          "id": "2127510156435169708",
+          "text": "Admins decide whether it's on for their organization.\n\nRead more: https://t.co/m4s3KQ2Oiw",
+          "createdAt": "2026-11-30T21:08:43.000Z",
+          "url": "https://x.com/claudeai/status/2127510156435169708",
+          "likes": 184,
+          "retweets": 3,
+          "replies": 7,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127510153205608636",
+          "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+          "createdAt": "2026-11-30T21:08:42.000Z",
+          "url": "https://x.com/claudeai/status/2127510153205608636",
+          "likes": 6725,
+          "retweets": 331,
+          "replies": 333,
+          "isQuote": true,
+          "quotedTweetId": "2100632677904744716"
+        }
+      ]
+    }
+  ],
   "stats": {
-    "xBuilders": 0,
-    "totalTweets": 0
-  },
-  "errors": [
-    "X API: User lookup failed: HTTP 402"
-  ]
+    "xBuilders": 11,
+    "totalTweets": 22
+  }
 }
