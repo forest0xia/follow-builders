@@ -1,11 +1,8 @@
 {
-  "generatedAt": "2026-12-16T02:05:19.060Z",
+  "generatedAt": "2026-12-16T06:26:50.748Z",
   "lookbackHours": 72,
   "blogs": [],
   "stats": {
     "blogPosts": 0
-  },
-  "errors": [
-    "Blog: Failed to fetch index for Claude Blog: HTTP 404"
-  ]
+  }
 }
